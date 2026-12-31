@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Classique Country Redirect for Shopify</title>
+<meta name="claude:search" content="Website for Classique Country Redirect, a Shopify app that redirects visitors by country. Shows a 3D globe with redirect arrows, how it works, features, pricing and common questions.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#f6ecd2;--mute:#c2b491;--blue:#e0b54a;--pad:clamp(20px,7vw,100px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#000;color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{margin:0 0 16px;line-height:1.08;letter-spacing:-.035em}h1{font-size:clamp(2.8rem,6.4vw,6rem);font-weight:800}h1 span{display:block;color:var(--blue)}h2{font-size:clamp(2rem,4vw,3.4rem)}h3{font-size:1.45rem}p{color:var(--mute);max-width:62ch}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.sky{background:radial-gradient(ellipse 40% 16% at 8% 82%,#fff 30%,#fff0),radial-gradient(ellipse 45% 20% at 92% 76%,#fff 30%,#fff0),linear-gradient(200deg,#9fd0fc,#e8f4ff 55%,#fff)}
+nav{margin:0 var(--pad);position:relative;top:22px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:12px 14px 12px 28px;border-radius:40px;background:#ffffffb8;border:1px solid #fff;box-shadow:0 10px 30px #2f6fc51f;backdrop-filter:blur(12px)}
+nav strong{font-size:1.25rem}nav a{color:var(--ink);text-decoration:none;font-size:15px;margin-right:22px}
+nav .cta,nav .cta:hover{margin:0;background:#101d3d;padding:10px 20px;box-shadow:none}
+.cta{display:inline-block;margin:10px 10px 0 0;padding:15px 28px;border-radius:40px;background:linear-gradient(#2b7bff,#1152ee);color:#fff;font-weight:600;font-size:15px;text-decoration:none;box-shadow:0 10px 24px #1560f548}
+.cta.alt{background:#fff;color:var(--ink);box-shadow:0 8px 22px #2f6fc51f}
+.hero,.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px 72px;align-items:center}
+.hero{padding:clamp(60px,8vw,100px) var(--pad)}.ticks{font-size:14px}
+.stage{position:relative}#globe{width:100%;aspect-ratio:1;max-height:640px}
+.chip{position:absolute;padding:12px 20px;border-radius:18px;background:#ffffffd9;box-shadow:0 14px 30px #1b4f9c2e;font-weight:600;font-size:15px;line-height:1.35;pointer-events:none}.chip small{display:block;color:var(--blue)}
+section{padding:clamp(56px,7vw,100px) var(--pad)}.tint{background:#f3f8ff}.center{text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;text-align:left;margin-top:36px}
+.card{padding:40px;border-radius:30px;border:1px solid #d5e5ff;background:linear-gradient(220deg,#e2eeff,#fbfdff 65%);box-shadow:0 14px 34px #1b4f9c10}
+.card:nth-child(2){border-color:#e6dbff;background:linear-gradient(220deg,#eee6ff,#fdfcff 65%)}.card:nth-child(3){border-color:#ffdbe1;background:linear-gradient(220deg,#ffe6ea,#fffcfc 65%)}
+.icon{display:grid;place-items:center;width:60px;height:60px;border-radius:17px;margin-bottom:28px;color:#fff;font-size:28px;background:linear-gradient(#5b9bff,#1560f5)}
+.card:nth-child(2) .icon{background:linear-gradient(#a98bff,#7440ee)}.card:nth-child(3) .icon{background:linear-gradient(#ff7d8e,#e5314f)}
+.panel{padding:clamp(18px,4vw,52px);border-radius:36px;background:linear-gradient(150deg,#dcebff,#97c5ff 55%,#c6c6ff)}
+.panel>div{background:#ffffffd4;border-radius:24px;padding:28px}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:13px 6px;border-bottom:1px solid #d8e4f6}
+ol{padding-left:20px}li{margin-bottom:14px}li h3{margin:0;font-size:1.15rem}li p{margin:2px 0}
+details{border-bottom:1px solid #dbe6f7;padding:20px 0}summary{cursor:pointer;font-weight:600;font-size:1.1rem}
+.end{background:radial-gradient(ellipse 35% 22% at 6% 12%,#fff 40%,#fff0),radial-gradient(ellipse 30% 20% at 96% 20%,#fff 40%,#fff0),linear-gradient(#fff,#d6ecff 40%,#a6d3fd)}
+.end section{text-align:center}footer{margin:0 var(--pad);padding:28px 0 40px;border-top:1px solid #7fb1e855;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px}footer a{color:var(--ink)}
+@media(max-width:700px){nav{border-radius:24px}.chip{font-size:12px;padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sky,.end{background:radial-gradient(ellipse 60% 55% at 75% 40%,#2a1f06,#000 70%)}
+.tint{background:#0b0904}
+nav{background:#0d0b06d9;border-color:#4a3a14;box-shadow:none}
+.cta,nav .cta,nav .cta:hover{background:linear-gradient(#f3d37a,#c29428);color:#000;box-shadow:0 10px 24px #c2942840}
+.cta.alt{background:#000;color:#e0b54a;border:1px solid #e0b54a;box-shadow:none}
+.chip{background:#0d0b06e6;border:1px solid #5c4818;box-shadow:none}
+.card,.card:nth-child(2),.card:nth-child(3),.panel>div{background:linear-gradient(220deg,#1d1606,#0a0803 70%);border:1px solid #4a3a14;box-shadow:none}
+.icon,.card:nth-child(2) .icon,.card:nth-child(3) .icon{background:linear-gradient(#f3d37a,#b98c22);color:#000}
+.panel{background:linear-gradient(150deg,#8a6a1c,#2a1f06 55%,#000)}
+th,td,details,footer{border-color:#3d3012}
+h1,h2,nav strong{font-family:Oswald,Impact,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.01em}
+nav{margin:0;top:0;border-radius:0;border:0;border-bottom:2px solid #e0b54a;padding:16px var(--pad)}
+.pass{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:20px 28px;border-radius:14px;background:linear-gradient(120deg,#f3d37a,#c29428);color:#000}
+.pass small{display:block;font-size:13px}.pass b{font:600 1.35rem Oswald,sans-serif}.pass i{font-style:normal;font-size:1.6rem}
+.pass p{color:#000;flex-basis:100%;margin:6px 0 0;padding-top:10px;border-top:2px dashed #0007;font-size:14px;max-width:none}
+.board{margin:32px 0;border:1px solid #4a3a14;border-radius:8px;background:#0a0803;text-align:left}
+.board th{padding:16px;color:#c2b491;font-weight:500}.board td{padding:16px;font:500 1.15rem Oswald,monospace;text-transform:uppercase;color:#f3d37a;white-space:nowrap}
+[hidden]{display:none!important}a.card{display:block;text-decoration:none;color:var(--ink)}article{max-width:760px;margin:auto}article h2{margin-top:28px}article h3{margin-top:28px}article a,#blog>article>a{color:var(--blue)}
+</style>
+</head>
+<body>
+<div class="sky" style="padding-top:1px">
+<nav><strong>Classique Country Redirect</strong><div><a href="#features">Features</a><a href="#about">About</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#blog">Blog</a></div><a class="cta" href="https://apps.shopify.com/redirects-1" target="_blank" rel="noopener">Start free trial ↗</a></nav>
+<header class="hero">
+  <div>
+    <h1>Now boarding: <span>the right store</span></h1>
+    <p>Classique Country Redirect takes Shopify shoppers to the store that matches their country, using rules you control.</p>
+    <a class="cta" href="https://apps.shopify.com/redirects-1" target="_blank" rel="noopener">Start free trial ↗</a><a class="cta alt" href="#how">See how it works</a>
+    <p class="ticks">✓ 15-day free trial &nbsp; ✓ Unlimited redirects</p>
+  </div>
+  <div class="stage">
+    <div id="globe" role="img" aria-label="Rotating globe with arrows redirecting visitors to several countries"></div>
+    <div class="pass" aria-label="Example redirect"><div><small>From</small><b id="pFrom">India</b></div><i>✈</i><div><small>To</small><b id="pTo">example.com/in</b></div><p>Campaign tag kept: <code>?utm_source=ads</code></p></div>
+  </div>
+</header>
+</div>
+<main>
+<section id="features" class="center">
+  <h2>Redirect departures</h2>
+  <p style="margin:auto">Each country rule is a route. Here is an example board.</p>
+  <div class="board scroll"><table><thead><tr><th>Visitor from</th><th>Destination</th><th>Campaign tags</th><th>Status</th></tr></thead><tbody id="board"></tbody></table></div>
+  <p style="margin:auto">Custom rules set the routes. Whitelisted URLs and IP addresses stay where they are.</p>
+</section>
+<section class="tint split">
+  <div>
+    <h2>Control where every visitor goes</h2>
+    <h3>Keep your campaign data</h3><p>UTM and tracking parameters are preserved through redirects.</p>
+    <h3>Protect search visibility</h3><p>Redirects are designed to be SEO-friendly.</p>
+    <h3>Set it up easily</h3><p>A simple interface for your country rules.</p>
+  </div>
+  <div class="panel"><div><h3>Redirect rules</h3><p>Example addresses</p><div class="scroll"><table><thead><tr><th>Visitor from</th><th>Goes to</th></tr></thead><tbody id="rules"></tbody></table></div></div></div>
+</section>
+<section id="about">
+  <div class="split">
+    <h2>About the app</h2>
+    <div>
+      <p class="lead">A shopper who lands on the wrong regional store has to find the right one alone. Classique Country Redirect takes that step off their hands.</p>
+      <p>The app is built for Shopify merchants who sell to more than one country. When someone visits, it checks which country they are in and follows the redirect rule you created for it, so a shopper in one market reaches the store meant for that market.</p>
+      <p>You stay in control of those journeys. Rules are yours to define, and you can connect multiple stores with unlimited redirects. When a page or a person should not be redirected, such as a team member checking another region’s store, add the URL or IP address to the whitelist.</p>
+      <p>Marketing data travels with the visitor. UTM and campaign tracking parameters are preserved through the redirect, so an ad click that starts on one store can still be attributed after it arrives at another. Redirects are also designed to be SEO-friendly.</p>
+    </div>
+  </div>
+</section>
+<section id="category">
+  <div class="split">
+    <h2>Category: Geolocation</h2>
+    <div>
+      <p class="lead">Geolocation apps adapt a store to where the shopper is.</p>
+      <p>On the Shopify App Store, Classique Country Redirect is listed under Geolocation. Its focus within that category is redirection: getting each visitor to the right destination by country.</p>
+      <p>This matters when you run separate stores for separate markets, each with its own products, prices, shipping terms or campaigns. A correct redirect puts shoppers in front of the offer that applies to them.</p>
+    </div>
+  </div>
+</section>
+<section class="center">
+  <h2>Who it helps</h2>
+  <div class="cards">
+    <div class="card"><h3>Multi-store brands</h3><p>Keep one front door while each market has its own store.</p></div>
+    <div class="card"><h3>Advertisers</h3><p>Run international campaigns and keep tracking parameters intact.</p></div>
+    <div class="card"><h3>Store teams</h3><p>Review any regional store by whitelisting your own IP address.</p></div>
+  </div>
+</section>
+<section id="how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Create your rules</h3><p>Choose which store or page each country should reach.</p></li>
+    <li><h3>A visitor arrives</h3><p>The app identifies the country they are browsing from.</p></li>
+    <li><h3>Exceptions are checked</h3><p>Whitelisted URLs and IP addresses skip the redirect.</p></li>
+    <li><h3>They reach the right store</h3><p>The redirect keeps your UTM and campaign tracking parameters.</p></li>
+  </ol>
+</section>
+<section id="pricing" class="tint center">
+  <h2>One simple plan</h2>
+  <div class="card" style="max-width:640px;margin:36px auto 12px"><h3>Starter: $2.49 a month</h3><p>Or $16.29 a year, saving 45%. Includes a 15-day free trial, unlimited redirects, redirection between multiple stores and SEO-safe redirection. Billed in USD.</p></div>
+  <a class="cta" href="https://apps.shopify.com/redirects-1" target="_blank" rel="noopener">Start your free trial</a>
+</section>
+<section id="faq">
+  <h2>Common questions</h2>
+  <details><summary>Can I redirect between several stores?</summary><p>Yes. The Starter plan includes redirection between multiple stores, with unlimited redirects.</p></details>
+  <details><summary>Will my campaign links still be tracked?</summary><p>Yes. UTM and campaign tracking parameters are preserved through the redirect.</p></details>
+  <details><summary>Can I skip the redirect for some visitors?</summary><p>Yes. Add their IP address or the URL to the whitelist.</p></details>
+  <details><summary>Is there a free trial?</summary><p>Yes, 15 days.</p></details>
+</section>
+</main>
+<section id="blog" hidden><div id="list"><h2>Blog</h2><p>Guides on country redirects and selling across borders.</p><div class="cards"><a class="card" href="#blog-geo-redirect-guide"><h3>Shopify country redirect: a practical guide</h3><p>A country redirect sends a shopper to the store or page meant for their market.</p></a><a class="card" href="#blog-multiple-stores"><h3>How to manage multiple Shopify stores by country</h3><p>Separate stores give you control over catalogue, pricing and campaigns in each market.</p></a><a class="card" href="#blog-seo-safe-redirects"><h3>Geolocation redirects and SEO: what to check</h3><p>Automatic redirects can hide pages from search engines.</p></a><a class="card" href="#blog-utm-tracking"><h3>Keep UTM parameters through a redirect</h3><p>UTM parameters tell your analytics where a visitor came from.</p></a><a class="card" href="#blog-whitelist"><h3>When to whitelist URLs and IP addresses</h3><p>A whitelist lets chosen visitors or pages skip redirection.</p></a><a class="card" href="#blog-redirect-loops"><h3>How to fix a redirect loop on your store</h3><p>A redirect loop happens when page A sends a visitor to B and B sends them back.</p></a><a class="card" href="#blog-international-checklist"><h3>Checklist for selling to a new country</h3><p>Confirm shipping rates and delivery times.</p></a><a class="card" href="#blog-landing-pages"><h3>Country landing pages that match your ads</h3><p>An ad promising local delivery should not lead to a global home page.</p></a><a class="card" href="#blog-vpn-visitors"><h3>Country detection and VPN users: what to expect</h3><p>Location is usually estimated from the IP address.</p></a><a class="card" href="#blog-testing"><h3>How to test country redirects before launch</h3><p>List each country, the starting URL and the expected destination.</p></a></div></div><article id="blog-geo-redirect-guide" hidden><a href="#blog">← All articles</a><h2>Shopify country redirect: a practical guide</h2><p>A country redirect sends a shopper to the store or page meant for their market. It helps when you sell in several countries with different prices, stock or shipping terms.</p><h3>Before you switch it on</h3><p>List each market and the exact destination it should reach. Check that every destination loads, shows the right currency and can ship to that country.</p><h3>Set your rules</h3><p>Start with your two or three biggest markets. Add rules one at a time and test each. Whitelist your team’s IP addresses so you can check other stores without being moved.</p><h3>After launch</h3><p>Watch bounce rate and conversion by country. A sudden drop often means a wrong destination or a redirect loop.</p><h3>Decide between a redirect and a suggestion</h3><p>An automatic redirect moves the shopper without asking. It is quick, and it suits cases where a store cannot serve people outside its market. The cost is control: a traveller, an expat or someone buying a gift for family abroad may want the other store. If your catalogue and shipping allow it, a visible country switcher gives those shoppers a way back. Think about who visits you before you choose how strict to be.</p><h3>Map destinations page by page</h3><p>Sending every visitor to a home page is the easiest rule to write and often the most frustrating to experience. Someone who clicked a link to a particular pair of shoes expects to see those shoes. Where your stores share product addresses, test that a product link arrives at the matching product. Where they do not, choose the closest useful page, such as the same collection, and avoid sending people to a page that says the item does not exist.</p><h3>Plan for everyone you did not list</h3><p>You will not create a rule for every country. Decide what unlisted visitors should see. For most merchants the safest answer is to leave them where they are, on a store that explains clearly where it ships. A vague redirect to an unrelated market causes more confusion than none.</p><h3>A worked example</h3><p>Imagine a brand with a main store, an Indian store and a UK store. It adds one rule for India and one for the United Kingdom, leaving all other visitors on the main store. The team whitelists the office IP address so staff can review all three. They then run through a home page, a product page and an ad link for each market before announcing anything. It is a small setup, but it is easy to understand and easy to fix.</p><h3>Keep a change log</h3><p>Record the date of each rule change, who made it and why. When sales in one market move unexpectedly, the log tells you quickly whether a redirect could be involved. Review it monthly, and remove rules for stores you have closed.</p><h3>Mistakes to avoid</h3><p>Do not switch on many rules at once, because you will not know which one caused a problem. Do not redirect shoppers to a store that cannot ship to them. Do not assume detection is always right: shared networks and VPNs can place a visitor in the wrong country. Finally, do not forget checkout. A shopper moved partway through buying may lose their cart, so test adding an item and then following a link from another market.</p><h3>Questions to ask before you choose an app</h3><p>Can you write rules per country? Are campaign tags kept? Can you exempt addresses and pages? How are search crawlers treated? Ask for a trial and answer these on your own store, not from a feature list. An hour of testing now is cheaper than a week of lost orders later.</p></article><article id="blog-multiple-stores" hidden><a href="#blog">← All articles</a><h2>How to manage multiple Shopify stores by country</h2><p>Separate stores give you control over catalogue, pricing and campaigns in each market. They also multiply your upkeep.</p><h3>When separate stores make sense</h3><p>Choose them when products, legal terms or fulfilment differ a lot between markets. If only currency and language differ, one store may be enough, so compare Shopify’s built-in market tools first.</p><h3>Keep them in order</h3><p>Use a consistent naming pattern, one shared launch checklist and a single list of redirect rules. Review that list whenever you add or retire a store.</p><h3>Count the real cost first</h3><p>Each extra store has its own theme, apps, products, discounts and content. A price change or seasonal banner has to be made more than once, and app subscriptions are often charged per store. Before opening another, write down who will own it each week. A neglected regional store, with old offers and missing stock, does more harm than a single well-kept global one.</p><h3>Decide what is shared and what is local</h3><p>Brand identity, product photography and core descriptions can usually be shared. Prices, promotions, delivery promises, returns terms and payment methods often need to be local. Make this split explicit so that a change to shared material reaches every store, and local teams know what they may edit.</p><h3>Keep product data consistent</h3><p>Use the same SKU for the same item everywhere. Consistent SKUs make stock reconciliation and reporting far simpler. Matching product handles also help when a shopper follows a link from one market to another, because the destination address is predictable.</p><h3>Connect the stores for shoppers</h3><p>Visitors rarely know you run several stores. Add a country selector that names each market plainly, and use redirect rules to guide people who land in the wrong place. Avoid rules that bounce shoppers between two stores, and test from each market after every change.</p><h3>Measure each market on its own terms</h3><p>Compare a store with its own past performance before comparing it with others. Market size, delivery times and buying seasons differ. Track sessions, conversion rate, average order value and support questions about shipping. If many shoppers switch away from the store you sent them to, your rule or your local offer needs attention.</p><h3>Know when to consolidate</h3><p>If two stores sell the same products at the same terms and differ only slightly, merging them may save real work. Plan it carefully, with permanent page-to-page redirects from the old addresses so existing links still work.</p><h3>A weekly routine that works</h3><p>On Monday, check that each store’s homepage, one product and checkout load correctly. Midweek, compare prices and stock for your best sellers. Before any campaign, confirm the discount exists in every store the ad can reach. At month end, review redirect rules and the list of people with admin access. None of these takes long, but skipping them is how regional stores drift apart.</p><h3>Write a launch checklist</h3><p>For each new product, list the fields that must be completed per market: price, description, images, shipping weight, tax setting and availability. A shared checklist stops an item from appearing in one country with a missing price or an untranslated title. Name one person who signs it off.</p><h3>Common pitfalls</h3><p>Merchants often copy a store and forget to update policies, contact details or currency formats. Shoppers notice. Read your own regional store as a first-time visitor would, including the confirmation email.</p></article><article id="blog-seo-safe-redirects" hidden><a href="#blog">← All articles</a><h2>Geolocation redirects and SEO: what to check</h2><p>Automatic redirects can hide pages from search engines. Google’s crawler mostly visits from the United States, so forced redirects may stop it seeing your other country versions.</p><h3>Safer practice</h3><p>Add hreflang tags linking each country version. Give every version its own URL. Include a visible way to change country. Google advises against automatic redirection based on location, so consider how strict your rules need to be.</p><h3>Test it</h3><p>Use URL Inspection in Search Console and confirm each version can be crawled.</p><h3>Why this matters</h3><p>Search engines index addresses. If a crawler asking for your French page is moved to your American one, the French page may never be indexed properly, and French shoppers may not find it in search. The problem is easy to miss because the site looks right to you.</p><h3>Set up hreflang correctly</h3><p>Each country version should list all the alternatives, including itself. The links must be returned: if the UK page points to the Indian page, the Indian page must point back. Use correct language and region codes, such as en-GB and en-IN, and consider an x-default entry for visitors who match none of them. Check whether your platform already adds these tags before adding more, because conflicting tags cause trouble.</p><h3>Do not disguise pages for crawlers</h3><p>Showing search engines something materially different from what people see is risky. The goal is a site where every version is reachable by a normal link, for crawlers and shoppers alike.</p><h3>A short audit</h3><p>Pick three important pages in each market. Request indexing information for them in Search Console. Confirm that each is indexed under its own address, that its canonical tag points to itself rather than to another country, and that the hreflang entries are present. Repeat after any theme change or new redirect rule.</p><h3>If traffic has already dropped</h3><p>Note the date of the drop and compare it with your change log. Temporarily loosening the redirect can help you test whether it is the cause. Recovery takes time, since pages must be crawled again.</p><h3>Choose a clear address structure</h3><p>You can separate markets with country domains, subdomains or subfolders. Country domains send a strong local signal but need more upkeep. Subfolders keep everything under one domain and are simpler to manage. Any of these can work; what matters is that each version has a stable address that does not change with the visitor.</p><h3>Localise the content itself</h3><p>Hreflang tells search engines which version is for whom, but it does not make pages useful. Two English stores with identical text may be treated as duplicates. Write local delivery details, returns information, sizing advice and examples. Use the words shoppers in that market actually search for, such as trainers in the UK and sneakers in the US.</p><h3>Temporary or permanent</h3><p>A location-based redirect depends on who is visiting, so it should be temporary (302). Permanent redirects (301) are for pages that have truly moved. Mixing them up can lead search engines to drop an address you meant to keep.</p></article><article id="blog-utm-tracking" hidden><a href="#blog">← All articles</a><h2>Keep UTM parameters through a redirect</h2><p>UTM parameters tell your analytics where a visitor came from. If a redirect drops them, paid and email traffic can show up as direct.</p><h3>How to test</h3><p>Open your store with a test tag such as ?utm_source=test&amp;utm_medium=email from another country. After the redirect, check the address bar and your real-time analytics. The tag should still be there.</p><h3>Good habits</h3><p>Use lowercase names, keep a shared tag list and retest after changing rules.</p><h3>The five common parameters</h3><p>utm_source names where the visit came from, such as a newsletter. utm_medium names the channel, such as email or cpc. utm_campaign names the promotion. utm_term and utm_content are optional and help separate keywords or creative versions.</p><h3>Check click IDs too</h3><p>Ad platforms often add their own identifiers, such as gclid from Google Ads or fbclid from Meta. These matter for conversion measurement as much as UTM tags, so include them in your test and confirm they survive the redirect.</p><h3>Test every route that earns money</h3><p>Build a short sheet with each active campaign link, the country you expect to test from and the final address. Open each link and compare. Then place a test visit and confirm your analytics records the right source. A tag visible in the address bar is a good sign, but the report is the real proof.</p><h3>Watch for separate domains</h3><p>When a redirect moves a shopper between domains, your analytics setup may count a new session or show your own store as the referrer. Review cross-domain settings so that one journey is not split in two.</p><h3>Name things once</h3><p>Email, Email and e-mail appear as different values in many reports. Agree lowercase names, keep them in one shared sheet and give one person responsibility for it. Never add UTM tags to links within your own site, because they can overwrite the original source.</p><h3>Diagnose a lost tag</h3><p>If a tag disappears, open the browser’s developer tools and watch the network tab as the page loads. You will see each step of the redirect and the address it requested. The first step that lacks the parameters is where to look. It may be your redirect rule, a theme script, another app or a link shortener. Disable one at a time and retest, then record what you found so the next person does not repeat the work.</p><h3>Before every campaign</h3><p>Click the live ad preview, not a copied link. Confirm the product is in stock in the destination store and that the advertised discount applies there. A perfectly tracked visit to the wrong offer is still a lost sale. Keep a screenshot of each test with the date.</p></article><article id="blog-whitelist" hidden><a href="#blog">← All articles</a><h2>When to whitelist URLs and IP addresses</h2><p>A whitelist lets chosen visitors or pages skip redirection.</p><h3>Useful cases</h3><p>Add your office IP so staff can review any regional store. Add pages that everyone should reach, such as a global press page or a campaign landing page. Add partner or agency IPs during testing.</p><h3>Keep it tidy</h3><p>Home internet addresses often change. Review the list every few months and remove entries you no longer recognise.</p><h3>IP whitelist or URL whitelist</h3><p>An IP whitelist applies to a person or network: whoever connects from that address is left alone. A URL whitelist applies to a page: everyone who requests it stays there. Use the first for people you trust and the second for content that should be the same worldwide.</p><h3>Finding the right address</h3><p>Ask each colleague to look up their public IP address from the network they actually use. An address beginning with 192.168 or 10. is a private one inside their own network and will not work. Mobile connections change address frequently, so they are a poor choice.</p><h3>Avoid lists that grow forever</h3><p>Keep a note beside each entry with an owner, a reason and a review date. Remove agency and contractor entries when the work ends. A forgotten entry can make testing misleading, because a colleague believes a rule is broken when they are simply exempt.</p><h3>Test as a shopper as well</h3><p>Once your address is whitelisted you no longer see what customers see. Before approving a change, check from a connection that is not on the list. Use a second device on mobile data or a remote testing service, and write down the result.</p></article><article id="blog-redirect-loops" hidden><a href="#blog">← All articles</a><h2>How to fix a redirect loop on your store</h2><p>A redirect loop happens when page A sends a visitor to B and B sends them back. The browser gives up with an error.</p><h3>Common causes</h3><p>Two stores that each redirect the same country to one another. A rule whose destination matches its own source. Another app or theme script also redirecting.</p><h3>Fix it</h3><p>Draw each rule as an arrow and look for circles. Turn off other redirect scripts, then enable rules one by one.</p></article><article id="blog-international-checklist" hidden><a href="#blog">← All articles</a><h2>Checklist for selling to a new country</h2><h3>Before launch</h3><p>Confirm shipping rates and delivery times. Set currency and prices. Check taxes and duties with an adviser. Translate key pages and policies. Offer payment methods local shoppers use.</p><h3>Routing</h3><p>Decide where visitors from the new country should land, add the rule and test it with campaign tags.</p><h3>First month</h3><p>Read support messages closely. They show what shoppers find unclear.</p></article><article id="blog-landing-pages" hidden><a href="#blog">← All articles</a><h2>Country landing pages that match your ads</h2><p>An ad promising local delivery should not lead to a global home page.</p><h3>Match message to market</h3><p>Show local prices, delivery times and offers on the page. Use spelling your readers expect.</p><h3>Route with care</h3><p>Send each campaign to the matching country URL directly. Use redirect rules as a safety net for shoppers who arrive elsewhere, and keep tracking tags intact.</p></article><article id="blog-vpn-visitors" hidden><a href="#blog">← All articles</a><h2>Country detection and VPN users: what to expect</h2><p>Location is usually estimated from the IP address. A shopper using a VPN may appear to be in another country, and travellers may be shown the wrong market.</p><h3>Help them recover</h3><p>Show a clear country switcher in your header or footer. State the currency and shipping destination plainly before checkout. Treat detected location as a sensible first guess, not proof of where someone lives.</p></article><article id="blog-testing" hidden><a href="#blog">← All articles</a><h2>How to test country redirects before launch</h2><h3>Make a test table</h3><p>List each country, the starting URL and the expected destination.</p><h3>Test each row</h3><p>Use a VPN or remote testing tool. Check desktop and mobile, a product page as well as the home page, and a URL with UTM tags. Confirm whitelisted addresses are not moved.</p><h3>Retest</h3><p>Repeat after theme updates, new apps or rule changes.</p></article></section>
+<div class="end">
+<section><h2>Give every shopper a local welcome.</h2><a class="cta" href="https://apps.shopify.com/redirects-1" target="_blank" rel="noopener">Start free trial ↗</a><a class="cta alt" href="#pricing">View pricing</a></section>
+<footer><strong>Classique Country Redirect</strong><span>By Universal apps</span><a href="https://apps.shopify.com/redirects-1" target="_blank" rel="noopener">Shopify App Store ↗</a></footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/1.6.9/topojson.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/datamaps/0.5.9/datamaps.world.min.js"></script>
+<script>
+function earthTexture(){
+  const W=2048,H=1024,cv=document.createElement("canvas");cv.width=W;cv.height=H;const x=cv.getContext("2d");
+  const X=lo=>(lo+180)/360*W,Y=la=>(90-la)/180*H;
+  const grad=(stops)=>{const g=x.createLinearGradient(0,0,0,H);stops.forEach(s=>g.addColorStop(s[0],s[1]));return g};
+  x.fillStyle=grad([[0,"#171205"],[.5,"#0b0902"],[1,"#171205"]]);x.fillRect(0,0,W,H);
+  try{
+    const t=Datamap.prototype.worldTopo,land=new Path2D();
+    topojson.feature(t,t.objects.world).features.forEach(f=>{
+      const g=f.geometry;if(!g)return;
+      (g.type==="Polygon"?[g.coordinates]:g.coordinates).forEach(poly=>poly.forEach(r=>{r.forEach((c,i)=>land[i?"lineTo":"moveTo"](X(c[0]),Y(c[1])));land.closePath()}));
+    });
+    x.strokeStyle="rgba(243,211,122,.9)";x.lineWidth=8;x.stroke(land);
+    x.save();x.clip(land,"evenodd");x.fillStyle="#5a4410";x.fillRect(0,0,W,H);
+    x.fillStyle="#f0c75a";for(let a=0;a<W;a+=7)for(let b=0;b<H;b+=7){x.beginPath();x.arc(a,b,2,0,7);x.fill()}
+    x.restore();
+    x.strokeStyle="rgba(224,181,74,.25)";x.lineWidth=2;
+    for(let a=0;a<=W;a+=W/18){x.beginPath();x.moveTo(a,0);x.lineTo(a,H);x.stroke()}
+    for(let b=H/9;b<H;b+=H/9){x.beginPath();x.moveTo(0,b);x.lineTo(W,b);x.stroke()}
+  }catch(e){console.warn("Coastline data unavailable",e)}
+  return cv;
+}
+</script>
+<script>
+const C=[["India",22,79,"example.com/in","Automatic"],["United States",39,-98,"example.com/us","Automatic"],["United Kingdom",54,-2,"example.com/uk","Popup"],["Germany",51,10,"example.com/de","Popup"],["Japan",36,138,"example.com/jp","Automatic"],["Brazil",-10,-52,"example.com/br","Automatic"],["Australia",-25,134,"example.com/au","Automatic"]];
+const $=id=>document.getElementById(id);
+C.forEach((c,i)=>{
+    $("rules").insertAdjacentHTML("beforeend",`<tr><td>${c[0]}</td><td>${c[3]}</td></tr>`);
+});
+try{
+  const box=$("globe"),R=new THREE.WebGLRenderer({antialias:true,alpha:true}),S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);
+  cam.position.z=6.4;R.setPixelRatio(Math.min(devicePixelRatio,2));box.appendChild(R.domElement);
+  const g=new THREE.Group();S.add(g);
+  const xyz=(la,lo,r=2)=>{la*=Math.PI/180;lo*=Math.PI/180;return new THREE.Vector3(r*Math.cos(la)*Math.sin(lo),r*Math.sin(la),r*Math.cos(la)*Math.cos(lo))};
+  const tex=new THREE.CanvasTexture(earthTexture());tex.anisotropy=R.capabilities.getMaxAnisotropy();
+  const earth=new THREE.Mesh(new THREE.SphereGeometry(1.98,96,96),new THREE.MeshPhongMaterial({map:tex,specular:0x4a3a14,shininess:14}));
+  earth.rotation.y=-Math.PI/2;g.add(earth);
+  S.add(new THREE.AmbientLight(0xffffff,.8));
+  const sun=new THREE.DirectionalLight(0xffffff,.4);sun.position.set(-3,2,4);S.add(sun);
+  S.add(new THREE.Mesh(new THREE.SphereGeometry(2.14,64,64),new THREE.ShaderMaterial({transparent:true,side:THREE.BackSide,depthWrite:false,
+    vertexShader:"varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
+    fragmentShader:"varying vec3 n;void main(){float i=pow(clamp(-n.z/0.4,0.,1.),2.);gl_FragColor=vec4(.9,.7,.25,i*.7);}"})));
+  const dot=(v,col,s)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(s,16,16),new THREE.MeshBasicMaterial({color:col}));m.position.copy(v);g.add(m);return m};
+  C.forEach(c=>dot(xyz(c[1],c[2]),0xffe29a,.018));
+  const hub=xyz(1,104);dot(hub,0xffe29a,.05);
+  const up=new THREE.Vector3(0,1,0),routes=[];
+  const cone=new THREE.ConeGeometry(.055,.16,16),white=new THREE.MeshBasicMaterial({color:0xffe29a}),blue=new THREE.MeshBasicMaterial({color:0xffe29a});
+  C.forEach((c,i)=>{
+    const b=xyz(c[1],c[2]),angle=hub.angleTo(b),axis=hub.clone().cross(b).normalize(),p=[];
+    for(let j=0;j<=60;j++){const k=j/60;p.push(hub.clone().applyAxisAngle(axis,angle*k).setLength(2+Math.sin(Math.PI*k)*(.08+angle*.22)))}
+    const curve=new THREE.CatmullRomCurve3(p);
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(curve,80,.009,8),blue));
+    const head=new THREE.Mesh(cone,white),runner=new THREE.Mesh(cone,white);runner.scale.setScalar(.7);g.add(head,runner);
+    head.position.copy(curve.getPointAt(.97));head.quaternion.setFromUnitVectors(up,curve.getTangentAt(.97));
+    routes.push({curve,runner,offset:i/C.length});
+  });
+  let ty=-80*Math.PI/180,t=0;const tx=.22;g.rotation.set(tx,ty,0);
+  const size=()=>{const w=box.clientWidth,h=box.clientHeight;R.setSize(w,h);cam.aspect=w/h;cam.position.z=Math.max(6.9,6.9*h/w);cam.updateProjectionMatrix()};
+  addEventListener("resize",size);size();
+  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let drag=null;
+  box.style.touchAction="pan-y";box.style.cursor="grab";
+  box.onpointerdown=e=>{drag=e.clientX;box.setPointerCapture(e.pointerId)};
+  box.onpointermove=e=>{if(drag!==null){ty+=(e.clientX-drag)*.008;drag=e.clientX}};
+  box.onpointerup=box.onpointercancel=()=>drag=null;
+  (function loop(){
+    requestAnimationFrame(loop);
+    if(!still){if(drag===null)ty+=.0015;t=(t+.004)%1}
+    g.rotation.y+=(ty-g.rotation.y)*(still?1:.08);
+    routes.forEach(r=>{const k=(t+r.offset)%1;r.runner.position.copy(r.curve.getPointAt(k));r.runner.quaternion.setFromUnitVectors(up,r.curve.getTangentAt(k))});
+    R.render(S,cam);
+  })();
+}catch(e){$("globe").textContent="The 3D globe couldn’t load in this browser."}
+
+C.forEach(c=>$("board").insertAdjacentHTML("beforeend",`<tr><td>${c[0]}</td><td>${c[3]}</td><td>Kept</td><td>Redirect</td></tr>`));
+let n=0;if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{const c=C[++n%C.length];$("pFrom").textContent=c[0];$("pTo").textContent=c[3]},2600);
+</script>
+<script>
+function route(){
+  const h=location.hash.slice(1),blog=h==="blog"||h.startsWith("blog-");
+  document.querySelectorAll(".hero,main,.end").forEach(e=>e.hidden=blog);
+  document.getElementById("blog").hidden=!blog;
+  const post=[...document.querySelectorAll("article")];post.forEach(a=>a.hidden=a.id!==h);
+  document.getElementById("list").hidden=post.some(a=>a.id===h);
+  if(blog)scrollTo(0,0);else{dispatchEvent(new Event("resize"));const t=h&&document.getElementById(h);if(t)t.scrollIntoView()}
+}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
